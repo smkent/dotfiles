@@ -4,3 +4,4 @@
 *.swo
 .tags
 .tags.*
+.DS_Store
