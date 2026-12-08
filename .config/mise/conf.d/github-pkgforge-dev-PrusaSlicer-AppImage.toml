@@ -1,0 +1,5 @@
+[tools."github:pkgforge-dev/PrusaSlicer-AppImage"]
+os = "linux/x86_64"
+postinstall = "{{ config_source | canonicalize | dirname | dirname }}/hooks/postinstall-github-pkgforge-dev-PrusaSlicer-AppImage"
+rename_exe = "PrusaSlicer.AppImage"
+version = "latest"
