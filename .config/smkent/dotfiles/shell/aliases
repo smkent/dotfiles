@@ -180,7 +180,9 @@ __gpg_device_file() {
     find "/media/${USER}" -mindepth 1 -maxdepth 2 -type f | fzf
 }
 
-command -v systemctl && alias gpg_reload="systemctl --user restart gpg-agent.socket gpg-agent-ssh.socket gpg-agent-extra.socket gpg-agent-browser.socket"
+if command -v systemctl >/dev/null 2>&1; then
+    alias gpg_reload="systemctl --user restart gpg-agent.socket gpg-agent-ssh.socket gpg-agent-extra.socket gpg-agent-browser.socket"
+fi
 
 gpg_live() {
     local mountpoint="gpgmount"
