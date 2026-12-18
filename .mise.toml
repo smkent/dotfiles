@@ -5,8 +5,8 @@ preinstall = { task = "dotfiles:vim:plugins" }
 postinstall = ["[ ! -e .git ] || prek --quiet install"]
 
 [tools]
-betterleaks = "latest"
-jactionlint = "latest"
+betterleaks = "1"
+jactionlint = "2"
 "pipx:commit-check" = "latest"
 "pipx:copier" = "latest"
 prek = "latest"
